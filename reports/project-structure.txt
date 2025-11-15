@@ -1,0 +1,64 @@
+NetGuard-FTT-api/
+├─ manage.py
+├─ db.sqlite3
+├─ REAL_TIME_COMMUNICATION_SETUP.md
+├─ test_websocket.py
+├─ test_inference.py
+├─ test_complete_flow.py
+├─ test_final_validation.py
+├─ websocket_test.py
+├─ comprehensive_test.py
+├─ debug_inference.py
+├─ debug_artifacts.py
+├─ test_real_inference.py
+├─ integrated_test.py
+├─ integrated_test_fixed.py
+├─ artifacts/
+│  ├─ ft_transformer_cicids_v2.pth
+│  └─ preprocessor_v2.pkl
+├─ data/
+│  └─ raw/
+│     ├─ Monday-WorkingHours.pcap_ISCX.csv
+│     ├─ Tuesday-WorkingHours.pcap_ISCX.csv
+│     ├─ Wednesday-workingHours.pcap_ISCX.csv
+│     ├─ Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+│     ├─ Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv
+│     ├─ Friday-WorkingHours-Morning.pcap_ISCX.csv
+│     ├─ Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+│     └─ Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+├─ NetGuard_FTT_api/
+│  ├─ __init__.py
+│  ├─ asgi.py
+│  ├─ settings.py
+│  ├─ urls.py
+│  └─ wsgi.py
+├─ traffic_monitor/
+│  ├─ __init__.py
+│  ├─ apps.py
+│  ├─ urls.py
+│  ├─ views.py
+│  ├─ serializers.py
+│  ├─ routing.py
+│  ├─ consumers.py
+│  ├─ consumers_mock.py
+│  ├─ preprocessor.py
+│  ├─ services/
+│  │  ├─ __init__.py
+│  │  ├─ inference_service.py
+│  │  └─ mock_preprocessor.py
+│  └─ management/
+│     ├─ __init__.py
+│     └─ commands/
+│        ├─ __init__.py
+│        ├─ start_simulation.py
+│        └─ inspect_preprocessor.py
+├─ scripts/
+│  └─ ws_test_client.py
+└─ .idea/
+   ├─ NetGuard-FTT-api.iml
+   ├─ modules.xml
+   ├─ misc.xml
+   ├─ vcs.xml
+   └─ inspectionProfiles/
+      ├─ Project_Default.xml
+      └─ profiles_settings.xml
